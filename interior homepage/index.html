@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Town Cafe | Daily Menu</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Responsive 2-Tier Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="../index.html">Town Cafe</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="../index.html">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="index.html" id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Desserts & Menu
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="menuDropdown">
+              <li><a class="dropdown-item active" href="index.html">Daily Bakery Menu</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="../Second interior homepage/index.html">Event Catering (Sub-page)</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="../contact form/index.html">Contact Us</a>
+          </li>
+                    <li class="nav-item">
+            <a class="nav-link" href="contact form/index.html">Contact Us</a>
+          </li>
+          <!-- ADDED: Shopping Cart Button -->
+          <li class="nav-item ms-lg-2">
+            <button class="btn btn-outline-light position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#shoppingCartDrawer" aria-controls="shoppingCartDrawer" aria-label="Open shopping cart">
+              Cart
+              <span id="cart-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                0
+              </span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Interior Page Header -->
+  <header class="interior-header">
+    <div class="container">
+      <h1 class="fw-bold">Daily Bakery Menu</h1>
+      <p class="mb-0 text-muted">Freshly baked every morning using locally sourced dairy and organic flour.</p>
+    </div>
+  </header>
+
+  <!-- Interior Page 2-Column Floated Layout -->
+  <main class="container my-5 float-wrapper">
+    <!-- Floated Main Section -->
+    <section class="main-section">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=900&q=85" class="card-img-top" alt="Lemon meringue tart">
+            <div class="card-body">
+              <h5 class="card-title">Lemon Meringue Tart</h5>
+              <p class="card-text">Crisp shortbread shell filled with tangy Meyer lemon curd and toasted meringue.</p>
+              <span class="badge bg-secondary">$5.50</span>
+              <button class="btn btn-small add-to-cart" data-name="Salted Caramel Cheesecake" data-price="6.75">Add to cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=85" class="card-img-top" alt="Fudge walnut brownies">
+            <div class="card-body">
+              <h5 class="card-title">Fudge Walnut Brownie</h5>
+              <p class="card-text">Rich Belgian dark chocolate brownie studded with roasted California walnuts.</p>
+              <span class="badge bg-secondary">$4.25</span>
+              <button class="btn btn-small add-to-cart" data-name="Fudge Walnut Brownie" data-price="4.25">Add to cart</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1626803775151-61d756612f97?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Chocolate ganache tart">
+            <div class="card-body">
+              <h5 class="card-title">Chocolate Ganache Tart</h5>
+              <p class="card-text">Decadent chocolate tart with a rich ganache filling and a crispy almond crust.</p>
+              <span class="badge bg-secondary">$5.75</span>
+              <button class="btn btn-small add-to-cart" data-name="Chocolate Ganache Tart" data-price="5.75">Add to cart</button>
+            </div>
+          </div>
+        </div>  
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="image/OIP (2).webp" class="card-img-top" alt="white chocolate cranberry blondie" width="900" height="600" loading="lazy">
+            <div class="card-body">
+              <h5 class="card-title">White Chocolate Cranberry Blondie</h5>
+              <p class="card-text">Rich white chocolate blondie studded with tart cranberries and a hint of citrus.</p>
+              <span class="badge bg-secondary">$8.50</span>
+              <button class="btn btn-small add-to-cart" data-name="White Chocolate Cranberry Blondie" data-price="8.50">Add to cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floated Aside -->
+    <aside class="side-aside">
+      <h4>Dietary & Allergen Info</h4>
+      <p class="small">We offer gluten-friendly and nut-free options daily. Please notify our staff of any severe allergies before ordering.</p>
+      <hr>
+      <h5>Bakery Hours</h5>
+      <ul class="list-unstyled small mb-3">
+        <li><strong>Mon - Fri:</strong> 7:00 AM  - 7:00 PM</li>
+        <li><strong>Sat - Sun:</strong> 8:00 AM - 8:00 PM</li>
+      </ul>
+      <a href="../Second interior homepage/index.html" class="btn btn-pink btn-sm w-100">View Event Catering</a>
+    </aside>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <p class="mb-0">&copy; 2026 Sweet Crumb Bakery. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- ADDED: Shopping Cart Offcanvas Drawer -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="shoppingCartDrawer" aria-labelledby="shoppingCartLabel">
+    <div class="offcanvas-header" style="background-color: #53231a; color: #fff;">
+      <h5 class="offcanvas-title" id="shoppingCartLabel">Your Town Cafe Order</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <ul id="cart-items-list" class="list-group list-group-flush mb-3">
+        <li class="list-group-item text-muted text-center py-4">Your cart is empty.</li>
+      </ul>
+      <div class="mt-auto border-top pt-3">
+        <div class="d-flex justify-content-between fw-bold mb-3">
+          <span>Total:</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button id="checkout-btn" class="btn btn-dark w-100" style="background-color: #9b1d07;" disabled>Checkout</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
